@@ -1172,7 +1172,7 @@
 		"terminal.ansiMagenta": "#94058a",
 		"terminal.ansiRed": "#940303",
 		"terminal.ansiWhite": "#311b92",//<- background color selection in terminal
-		"terminal.ansiYellow":"#1a1b03",
+		"terminal.ansiYellow":"#C5CC00",
 		"terminal.selectionBackground": "#94058a",
 		"terminalCursor.background": "#002b25",
 		"terminalCursor.foreground": "#00d4b1",
